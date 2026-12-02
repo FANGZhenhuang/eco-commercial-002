@@ -29,7 +29,7 @@ export const AboutHeroText: React.FC<AboutHeroTextProps> = ({
       </h1>
 
       <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-[17px] font-semibold leading-relaxed text-black text-right">
-        eco是一个很牛逼的东西，他们真的很牛逼，真真很牛逼，真的十分非常超级无敌牛逼。你们一定要给我们钱
+        eco工作室以跨学科为内核，实验与实践、艺术与落地双线并行，专注数字艺术、展览设计、体验与交互、装置与游戏等领域。我们与科研机构、美术馆、艺术节及品牌协作，将前沿艺术与科技转化为可体验的空间、视觉与交互叙事。
       </p>
     </motion.section>
   );
