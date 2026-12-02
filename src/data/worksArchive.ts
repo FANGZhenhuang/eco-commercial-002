@@ -248,8 +248,8 @@ export const WORKS_ARCHIVE: WorkProject[] = [
   {
     id: 'work-zhejiang-clean-map',
     title: '浙江省廉洁文化地图',
-    rawTypes: ['数字艺术'],
-    tags: normalizeTags(['数字艺术']),
+    rawTypes: ['视觉设计', '应用设计', '网页设计', '数字艺术'],
+    tags: normalizeTags(['视觉设计', '应用设计', '网页设计', '数字艺术']),
     date: '2025.11',
     client: '浙江省教育厅',
     techStack: 'ComfyUI、AIGC、Ps、Ai、Web',
