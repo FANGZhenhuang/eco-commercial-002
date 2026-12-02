@@ -347,8 +347,8 @@ export const WORKS_ARCHIVE: WorkProject[] = [
   {
     id: 'work-dust-remembers',
     title: '尘埃会记得 Sand Remember',
-    rawTypes: ['雕塑'],
-    tags: normalizeTags(['雕塑']),
+    rawTypes: ['实验艺术'],
+    tags: normalizeTags(['实验艺术']),
     date: '暂无',
     client: '暂无',
     techStack: '暂无',
